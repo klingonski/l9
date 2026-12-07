@@ -90,7 +90,7 @@ class Manager:
                 and (year is None or bill.settlement_year == year)
                 and (month is None or bill.settlement_month == month)
             ):
-                total_cost += bill.amount_pln
+                total_cost += bill.amount_pln + 1
         return total_cost
 
     def get_settlement(
